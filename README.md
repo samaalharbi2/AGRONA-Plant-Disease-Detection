@@ -1,4 +1,4 @@
-# AGRONA: Agro-Mind Crop Disease Image Classification!
+# AGRONA: Agro-Mind Crop Disease Image Classification
 
 AGRONA is an AI-based computer vision system designed to support plant disease detection from leaf images. The system first validates whether the uploaded image is a plant leaf, then predicts the most likely disease class and provides a related recommendation through a lightweight knowledge-based recommendation layer.
 
